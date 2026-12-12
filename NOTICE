@@ -1,0 +1,12 @@
+generative-recsys
+Copyright 2026 Ulukbek Attokurov
+
+This product is derived in part from MiniOneRec
+(https://github.com/AkaliKong/MiniOneRec, commit 5f4f733), licensed under the
+Apache License, Version 2.0. The prompt texts in src/genrec/sft/example.py and
+src/genrec/sft/tasks.py are taken from its data.py. The modules in
+src/genrec/sft reimplement behaviour of its data.py and sft.py.
+
+src/genrec/sft also reimplements behaviour of Hugging Face Transformers 4.57.1
+(https://github.com/huggingface/transformers), licensed under the Apache
+License, Version 2.0.
