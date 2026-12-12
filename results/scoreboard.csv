@@ -1,0 +1,6 @@
+model,dataset,hr@5,ndcg@5,hr@10,ndcg@10,invalid_pct,note
+Most popular,Industrial_and_Scientific,0.0472,0.0457,0.0642,0.0511,0.0,counts over train + valid
+Most popular (recent window),Industrial_and_Scientific,0.0585,0.0508,0.0743,0.0560,0.0,last 4000 rows of train + valid; window chosen on valid
+SFT Qwen2.5-0.5B (reference sft.py),Industrial_and_Scientific,0.1015,0.0807,0.1335,0.0911,0.0,MiniOneRec 5f4f733
+SFT Qwen2.5-0.5B (genrec.sft),Industrial_and_Scientific,0.1008,0.0789,0.1332,0.0894,0.0,this repository
+MiniOneRec 1.5B after RL (released checkpoint),Industrial_and_Scientific,0.1319,0.1091,0.1577,0.1174,0.0,authors' checkpoint; evaluated here
